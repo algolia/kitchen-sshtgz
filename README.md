@@ -13,6 +13,17 @@ transport:
   name: ssh_tgz
 ```
 
+Version compatibility
+---------------------
+
+Be carefull this gem version needs to be adapted depending on the test-kitchen gem version (actually depending on the chefdk / chef-workstation / cinc-workstation).
+
+| test-kitchen | kitchen-sshtgz |
+| ------------ | -------------- |
+| ~> 2.0       | ~> 1.0         |
+| ~> 3.0       | ~> 2.0         |
+
+
 License
 -------
 

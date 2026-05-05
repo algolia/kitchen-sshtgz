@@ -22,7 +22,7 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency 'test-kitchen',  '~> 3.9'
   spec.add_runtime_dependency 'net-ssh', '~> 7.3'
   spec.add_runtime_dependency 'net-scp', '~> 4.1'
-  spec.add_runtime_dependency 'zlib', '~> 2.1'
+  spec.add_runtime_dependency 'zlib', '~> 3.0'
   spec.add_runtime_dependency 'tempfile' , '~> 0.2.1'
 
   spec.add_development_dependency 'bundler', '~> 1.17', '>= 1.17.2'

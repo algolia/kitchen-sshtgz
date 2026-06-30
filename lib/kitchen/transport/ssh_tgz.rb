@@ -60,6 +60,12 @@ module Kitchen
 
         # (see Ssh::Connection#upload)
         def upload(locals, remote)
+          # dirty work-around when this transport is used to push the "install script"
+          if Array(locals).length == 1
+            super
+            return
+          end
+
           # attempt tar-gzip upload, to improve performance.
           return if Array(locals).empty? || upload_via_tgz(Array(locals), remote)
 
